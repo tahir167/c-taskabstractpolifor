@@ -1,0 +1,14 @@
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.AssemblyInfoInputs.cache
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.AssemblyInfo.cs
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\bin\Debug\net8.0\goodproject.exe
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\bin\Debug\net8.0\goodproject.deps.json
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\bin\Debug\net8.0\goodproject.runtimeconfig.json
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\bin\Debug\net8.0\goodproject.dll
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\bin\Debug\net8.0\goodproject.pdb
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.dll
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\refint\goodproject.dll
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.pdb
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\goodproject.genruntimeconfig.cache
+C:\Users\hp\OneDrive\Desktop\classc#\goodproject\goodproject\obj\Debug\net8.0\ref\goodproject.dll

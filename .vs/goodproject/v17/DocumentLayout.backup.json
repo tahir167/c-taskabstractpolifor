@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|c:\\users\\hp\\onedrive\\desktop\\classc#\\goodproject\\goodproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|solutionrelative:goodproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|c:\\users\\hp\\onedrive\\desktop\\classc#\\goodproject\\goodproject\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|solutionrelative:goodproject\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|c:\\users\\hp\\onedrive\\desktop\\classc#\\goodproject\\goodproject\\doctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C120D5DA-9E0D-4FD0-B2EE-E7F1B1ED0AE6}|goodproject\\goodproject.csproj|solutionrelative:goodproject\\doctors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\DoctorService.cs",
+              "RelativeDocumentMoniker": "goodproject\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\DoctorService.cs*",
+              "RelativeToolTip": "goodproject\\DoctorService.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwDsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:55:40.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Doctors.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\Doctors.cs",
+              "RelativeDocumentMoniker": "goodproject\\Doctors.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\Doctors.cs",
+              "RelativeToolTip": "goodproject\\Doctors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T13:52:12.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\Program.cs",
+              "RelativeDocumentMoniker": "goodproject\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\classc#\\goodproject\\goodproject\\Program.cs*",
+              "RelativeToolTip": "goodproject\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:46:16.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
